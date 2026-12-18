@@ -2,8 +2,8 @@
 Changelog for package autoware_cuda_utils
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.1.0 (2026-12-18)
+------------------
 * fix(autoware_cuda_utils): export the scoped header folder (`#10 <https://github.com/mitsudome-r/autoware_cuda/issues/10>`_)
   After Jazzy, ament_auto_package always installs the headers to
   include/<package>. The target exported include/, so every CUDA
